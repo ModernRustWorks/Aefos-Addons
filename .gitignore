@@ -18,3 +18,11 @@ dist/
 .DS_Store
 Thumbs.db
 *.swp
+
+# 3. Working notes. Encargos, measurements and agent scaffolding never reach a
+#    public catalogue.
+.project/
+.agents/
+.claude/
+.codex/
+agy-settings.json
