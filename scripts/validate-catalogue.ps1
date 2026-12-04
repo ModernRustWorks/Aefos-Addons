@@ -43,7 +43,7 @@ Set-StrictMode -Version Latest
 $RepoRoot   = Split-Path -Parent $PSScriptRoot
 $AddonsRoot = Join-Path $RepoRoot 'addons'
 $KnownTypes = @('command', 'mcp', 'tool')
-$Owner      = 'ModernRustWorks/Aefos-Addons'
+$Owner      = 'ModernRustWorks/aefos-addons'
 
 $script:Problems = New-Object System.Collections.Generic.List[string]
 $script:Checked  = 0

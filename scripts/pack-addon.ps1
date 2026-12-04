@@ -52,7 +52,7 @@ $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 
 $RepoRoot = Split-Path -Parent $PSScriptRoot
-$Owner    = 'ModernRustWorks/Aefos-Addons'
+$Owner    = 'ModernRustWorks/aefos-addons'
 
 function Write-Step([string] $Message) {
   Write-Host "==> $Message" -ForegroundColor Cyan
