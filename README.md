@@ -84,7 +84,7 @@ must match its directory.
   "type": "command",
   "trust": "official",
   "version": "1.0.0",
-  "url": "https://github.com/ModernRustWorks/Aefos-Addons/releases/download/v1.0.0/example-1.0.0.zip",
+  "url": "https://github.com/ModernRustWorks/aefos-addons/releases/download/v1.0.0/example-1.0.0.zip",
   "sha256": "…",
   "requirements": { "crawrad_version": ">=0.1.0" }
 }
