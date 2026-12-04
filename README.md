@@ -1,8 +1,9 @@
-# CrawRAD Addons
+# Aefos Addons
 
-The catalogue of **addons for [CrawRAD](https://github.com/ModernRustWorks/crawrad)** —
-the visual RAD IDE for Rust. An addon teaches CrawRAD's assistant a new skill,
-wires an MCP server, or ships a tool.
+The catalogue of **addons for Aefos AI inside
+[CrawRAD](https://github.com/ModernRustWorks/crawrad)** — the visual RAD IDE for
+Rust. An addon teaches the assistant a new skill, wires an MCP server, or ships
+a tool.
 
 This repository is the **source of truth**. Each addon lives as a folder under
 `addons/<type>/`, so the tree stays legible at a glance:
@@ -22,9 +23,11 @@ this README is the contract.
 
 ## One contract, two catalogues
 
-The format here is **deliberately identical** to
-[Aefos Addons](https://github.com/ModernDelphiWorks/Aefos-Addons), the catalogue
-for the Delphi side: same bundle layout, same `registry.json` shape, same
+This catalogue carries **the same name as its Delphi twin**,
+[ModernDelphiWorks/Aefos-Addons](https://github.com/ModernDelphiWorks/Aefos-Addons)
+— same repository name, different organization, because Aefos AI is one brand
+across both worlds. The format is **deliberately identical** too: same bundle
+layout, same `registry.json` shape, same
 [OKF](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)
 knowledge tree, same `sha256`-as-identity, same trust tiers.
 
@@ -81,7 +84,7 @@ must match its directory.
   "type": "command",
   "trust": "official",
   "version": "1.0.0",
-  "url": "https://github.com/ModernRustWorks/crawrad-addons/releases/download/v1.0.0/example-1.0.0.zip",
+  "url": "https://github.com/ModernRustWorks/Aefos-Addons/releases/download/v1.0.0/example-1.0.0.zip",
   "sha256": "…",
   "requirements": { "crawrad_version": ">=0.1.0" }
 }
